@@ -6,12 +6,12 @@ CareHub is a full-stack web application designed to simplify access to beauty an
 
 ## 🔧 Tech Stack Overview
 
-| Layer             | Technology Used             |
-|------------------|------------------------------|
+| Layer             | Technology Used                |
+|------------------ |--------------------------------|
 | **Frontend**      | HTML, Tailwind CSS, JavaScript |
-| **Backend**       | Django + Django REST Framework |
-| **Database**      | PostgreSQL                   |
-| **Project Tools** | Asana (Project Management)   |
+| **Backend**       | Django                         |
+| **Database**      | PostgreSQL                     |
+| **Project Tools** | Asana (Project Management)     |
 
 ---
 
