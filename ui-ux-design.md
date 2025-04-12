@@ -50,6 +50,7 @@ The UI/UX design of CareHub is centered around simplicity, accessibility, and ea
 ## 📷 Preview Gallery
 
 > Coming Soon: Screenshots and mockups of the UI
+![image](https://github.com/user-attachments/assets/1dbf8db6-a41a-4560-be60-55f9eea69137)
 
 ---
 
