@@ -32,18 +32,6 @@ furnished to do so, subject to the following conditions:
   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS  
   IN THE SOFTWARE.
 
----
 
-## 👥 Contributors
-
-| Name               | GitHub                                  |
-|--------------------|------------------------------------------|
-| Israt Jahan Reshma | [IsratJahanR](https://github.com/IsratJahanR) |
-| Md Rakibul Islam   | [rakib151p](https://github.com/rakib151p)     |
-| Asfak Shahriur     | [asfak27](https://github.com/asfak27)         |
-| Rajesh Saha (Mentor) | [rajeshsaha-bs23](https://github.com/rajeshsaha-bs23) |
-
----
-
-> © 2025 Quantum Trio – Learnathon 3.0  
+ 
 > Open-source under [MIT License](https://opensource.org/licenses/MIT)
