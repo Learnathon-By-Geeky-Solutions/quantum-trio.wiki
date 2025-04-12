@@ -57,7 +57,7 @@ The UI/UX design of CareHub is centered around simplicity, accessibility, and ea
 |----------------------|----------------------|-------------|
 | ![Chat](https://github.com/user-attachments/assets/d78e2fa8-541a-40ee-ad36-7628f21a6596) | ![Confirmation](https://github.com/user-attachments/assets/047c10f8-f6ec-4b63-8391-f5ad1779a471) | ![Admin](https://github.com/user-attachments/assets/c4d35c0d-c514-4529-8635-7a9eb04835fd) |
 
-| Shop Profile | User History | Detailed Report |
+| Shop Profile | Select Service | Chose barber |
 |----------------|--------------|-----------------|
 | ![Shop](https://github.com/user-attachments/assets/bdf1a27d-cb4a-44ec-a349-c72fe01a29e7) | ![History](https://github.com/user-attachments/assets/72c86732-44b0-4e68-af15-9d620586a66e) | ![Report](https://github.com/user-attachments/assets/c42dad2a-7ada-4639-a276-8be48485f25e) |
 
