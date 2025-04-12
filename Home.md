@@ -86,8 +86,8 @@ quantum-trio/
 | Name              | Role         | GitHub Username                                 |
 |-------------------|--------------|--------------------------------------------------|
 | Israt Jahan Reshma | Team Leader  | [IsratJahanR](https://github.com/IsratJahanR)     |
-| Md Rakib Hossain  | Member       | [rakib151p](https://github.com/rakib151p)         |
-| Asfak Uz Zaman    | Member       | [asfak27](https://github.com/asfak27)             |
+| Md Rakibul Islam  | Member       | [rakib151p](https://github.com/rakib151p)         |
+| Asfak Shahriur    | Member       | [asfak27](https://github.com/asfak27)             |
 | Rajesh Saha       | Mentor       | [rajeshsaha-bs23](https://github.com/rajeshsaha-bs23) |
 
 ## 📜 Environment Variables
