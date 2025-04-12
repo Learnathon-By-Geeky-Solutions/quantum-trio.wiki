@@ -7,3 +7,5 @@ Crafted with ❤️ by **Team Quantum-Trio** for **Learnathon 3.0**.
 📬 Contact: [isratjahan151q@gmail.com](mailto:isratjahan151q@gmail.com)
 
 ---
+
+> © 2025 Quantum Trio – Learnathon 3.0 
