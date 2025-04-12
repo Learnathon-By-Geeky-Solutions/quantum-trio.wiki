@@ -1,77 +1,94 @@
 # 🏗️ System Architecture – CareHub
 
-CareHub is designed using a modular and scalable architecture to ensure maintainability, performance, and an excellent user experience. Below is an overview of the core architectural components:
+CareHub is a full-stack web application designed to simplify access to beauty and wellness services. The architecture prioritizes modularity, usability, and performance, leveraging Django’s built-in capabilities and Django REST Framework (DRF) for handling data flow between the frontend and backend.
 
 ---
 
 ## 🔧 Tech Stack Overview
 
-| Layer           | Technology Used                     |
-|----------------|--------------------------------------|
-| **Frontend**    | HTML, Tailwind CSS, JavaScript       |
-| **Backend**     | Django Framework                     |
-| **Database**    | PostgreSQL                           |
-| **Project Management** | Asana                          |
+| Layer             | Technology Used             |
+|------------------|------------------------------|
+| **Frontend**      | HTML, Tailwind CSS, JavaScript |
+| **Backend**       | Django + Django REST Framework |
+| **Database**      | PostgreSQL                   |
+| **Project Tools** | Asana (Project Management)   |
 
 ---
 
 ## 📐 High-Level Architecture
 
-    +---------------------+
-    |   User Interface    |
-    | (HTML, Tailwind CSS)|
-    +----------+----------+
-               |
-               ▼
-    +----------+----------+
-    |    Django Backend   |
-    |  (API + Business    |
-    |   Logic Layer)      |
-    +----------+----------+
-               |
-               ▼
-    +----------+----------+
-    |      PostgreSQL     |
-    |     (Data Layer)    |
-    +---------------------+
+    +-----------------------+
+    |    Web Interface      |
+    |  (HTML, Tailwind CSS) |
+    +-----------+-----------+
+                |
+                ▼
+    +-----------+-----------+
+    |     Django Backend     |
+    | (Views, DRF Serializers|
+    |    & Authentication)   |
+    +-----------+-----------+
+                |
+                ▼
+    +-----------+-----------+
+    |        PostgreSQL      |
+    |   (Persistent Storage) |
+    +------------------------+
 
 ---
 
 ## 🧩 Core Components
 
-### 1. **Frontend (Client-Side)**
-- User-friendly interface for both customers and shop owners.
-- Responsive design using **Tailwind CSS**.
-- Integrates seamlessly with backend APIs.
+### 1. **Frontend**
+- Built using basic **HTML**, **Tailwind CSS**, and **JavaScript**.
+- Interfaces directly with Django views and templates for dynamic rendering.
+- No external API calls – DRF is used for internal logic and form data processing.
 
-### 2. **Backend (Server-Side)**
-- Developed with **Django**, handling authentication, business logic, and data processing.
-- RESTful APIs to manage user profiles, services, bookings, and chats.
+### 2. **Backend**
+- Developed using **Django** with **Django REST Framework**.
+- Handles all business logic, request processing, authentication, and database communication.
+- DRF is used for:
+  - Serializing and deserializing data
+  - Handling views and permissions
+  - Managing responses with JSON for in-app communication
 
 ### 3. **Database**
-- PostgreSQL manages structured data, including:
-  - User Profiles
-  - Shop Listings
-  - Services & Bookings
-  - Reviews & Ratings
-  - Notifications & Reports
+- **PostgreSQL** stores all user and application data including:
+  - User Profiles (Customers & Shops)
+  - Services, Bookings & Workers
+  - Ratings, Reviews, Notifications
+  - Admin controls and reports
 
 ---
 
-## 🔄 Communication Flow
+## 🔄 Data Flow
 
-1. User interacts with the frontend interface.
-2. Frontend sends requests to Django backend via RESTful APIs.
-3. Backend processes the request, accesses the database, and returns appropriate responses.
-4. Frontend updates the UI based on the backend response.
+1. User performs an action on the UI (e.g., booking a service).
+2. Request is handled by Django views and routed internally using DRF.
+3. DRF processes the request through serializers, interacts with the database, and returns a response.
+4. Frontend updates the interface accordingly (via page reload or dynamic DOM changes).
 
 ---
 
-## 🧠 Scalability & Extensibility
+## 🔐 Security & Access Control
 
-- **Modular Design**: Components are separated to ensure easy updates and testing.
-- **Secure Authentication**: Ensures data privacy and user control.
-- **Future Ready**: Easily extendable to include mobile apps or third-party integrations (like payment gateways).
+- **Authentication**: Custom login/signup for customers and shops.
+- **Authorization**: Role-based views for admins, shop managers, and customers.
+- **Form Validation & CSRF Protection**: Built-in Django security features enabled.
+
+---
+
+## 🧠 Extensibility & Scalability
+
+- Easily extendable to mobile or React frontend via DRF APIs.
+- Modular models and views enable feature additions with minimal changes.
+- Potential future integrations: Payment Gateway APIs, Maps APIs, Real-time Chat.
+
+---
+
+## 🧭 Summary
+
+The CareHub system integrates Django and DRF in a clean, unified structure that delivers both frontend rendering and API-style data handling – perfect for a full-stack web platform with modern UI and robust backend logic.
 
 ---
 
@@ -79,38 +96,55 @@ CareHub is designed using a modular and scalable architecture to ensure maintain
 
 ## 🧩 Core Components
 
-### 1. **Frontend (Client-Side)**
-- User-friendly interface for both customers and shop owners.
-- Responsive design using **Tailwind CSS**.
-- Integrates seamlessly with backend APIs.
+### 1. **Frontend**
+- Built using basic **HTML**, **Tailwind CSS**, and **JavaScript**.
+- Interfaces directly with Django views and templates for dynamic rendering.
+- No external API calls – DRF is used for internal logic and form data processing.
 
-### 2. **Backend (Server-Side)**
-- Developed with **Django**, handling authentication, business logic, and data processing.
-- RESTful APIs to manage user profiles, services, bookings, and chats.
+### 2. **Backend**
+- Developed using **Django** with **Django REST Framework**.
+- Handles all business logic, request processing, authentication, and database communication.
+- DRF is used for:
+  - Serializing and deserializing data
+  - Handling views and permissions
+  - Managing responses with JSON for in-app communication
 
 ### 3. **Database**
-- PostgreSQL manages structured data, including:
-  - User Profiles
-  - Shop Listings
-  - Services & Bookings
-  - Reviews & Ratings
-  - Notifications & Reports
+- **PostgreSQL** stores all user and application data including:
+  - User Profiles (Customers & Shops)
+  - Services, Bookings & Workers
+  - Ratings, Reviews, Notifications
+  - Admin controls and reports
 
 ---
 
-## 🔄 Communication Flow
+## 🔄 Data Flow
 
-1. User interacts with the frontend interface.
-2. Frontend sends requests to Django backend via RESTful APIs.
-3. Backend processes the request, accesses the database, and returns appropriate responses.
-4. Frontend updates the UI based on the backend response.
+1. User performs an action on the UI (e.g., booking a service).
+2. Request is handled by Django views and routed internally using DRF.
+3. DRF processes the request through serializers, interacts with the database, and returns a response.
+4. Frontend updates the interface accordingly (via page reload or dynamic DOM changes).
 
 ---
 
-## 🧠 Scalability & Extensibility
+## 🔐 Security & Access Control
 
-- **Modular Design**: Components are separated to ensure easy updates and testing.
-- **Secure Authentication**: Ensures data privacy and user control.
-- **Future Ready**: Easily extendable to include mobile apps or third-party integrations (like payment gateways).
+- **Authentication**: Custom login/signup for customers and shops.
+- **Authorization**: Role-based views for admins, shop managers, and customers.
+- **Form Validation & CSRF Protection**: Built-in Django security features enabled.
+
+---
+
+## 🧠 Extensibility & Scalability
+
+- Easily extendable to mobile or React frontend via DRF APIs.
+- Modular models and views enable feature additions with minimal changes.
+- Potential future integrations: Payment Gateway APIs, Maps APIs, Real-time Chat.
+
+---
+
+## 🧭 Summary
+
+The CareHub system integrates Django and DRF in a clean, unified structure that delivers both frontend rendering and API-style data handling – perfect for a full-stack web platform with modern UI and robust backend logic.
 
 ---
