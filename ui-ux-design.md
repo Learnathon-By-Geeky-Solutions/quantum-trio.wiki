@@ -49,7 +49,7 @@ The UI/UX design of CareHub is centered around simplicity, accessibility, and ea
 
 ## 📷 Preview Gallery
 
-| Home & Booking Page | Service Details | Profile & Reviews |
+| Service Details | Home | Profile & Reviews |
 |---------------------|------------------|-------------------|
 | ![Home](https://github.com/user-attachments/assets/86a689da-b24f-485d-8809-c09ed2605e32) | ![Service](https://github.com/user-attachments/assets/1dbf8db6-a41a-4560-be60-55f9eea69137) | ![Profile](https://github.com/user-attachments/assets/747fe6d0-fe17-4c5c-90ab-c9be32a7979d) |
 
