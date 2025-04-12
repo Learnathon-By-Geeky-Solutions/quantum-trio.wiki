@@ -53,19 +53,19 @@ The UI/UX design of CareHub is centered around simplicity, accessibility, and ea
 |---------------------|------------------|-------------------|
 | ![Home](https://github.com/user-attachments/assets/86a689da-b24f-485d-8809-c09ed2605e32) | ![Service](https://github.com/user-attachments/assets/1dbf8db6-a41a-4560-be60-55f9eea69137) | ![Profile](https://github.com/user-attachments/assets/747fe6d0-fe17-4c5c-90ab-c9be32a7979d) |
 
-| Search Location | Booking Confirmation | Customer Profile |
+| Search Location | Contract with Team | Customer Profile |
 |----------------------|----------------------|-------------|
 | ![Chat](https://github.com/user-attachments/assets/d78e2fa8-541a-40ee-ad36-7628f21a6596) | ![Confirmation](https://github.com/user-attachments/assets/047c10f8-f6ec-4b63-8391-f5ad1779a471) | ![Admin](https://github.com/user-attachments/assets/c4d35c0d-c514-4529-8635-7a9eb04835fd) |
 
-| Shop Dashboard | User History | Detailed Report |
+| Shop Profile | User History | Detailed Report |
 |----------------|--------------|-----------------|
 | ![Shop](https://github.com/user-attachments/assets/bdf1a27d-cb4a-44ec-a349-c72fe01a29e7) | ![History](https://github.com/user-attachments/assets/72c86732-44b0-4e68-af15-9d620586a66e) | ![Report](https://github.com/user-attachments/assets/c42dad2a-7ada-4639-a276-8be48485f25e) |
 
-| App Flow Diagram |
+| Booking Process |
 |------------------|
 | ![Diagram](https://github.com/user-attachments/assets/130141eb-5adb-4e4d-bf9c-d42c2d53953c) |
 
-| Notification Example |
+| Successfull Boaking Report |
 |----------------------|
 | ![Notification](https://github.com/user-attachments/assets/df113738-cb9b-46be-9720-dce2dd661fb7) |
 
