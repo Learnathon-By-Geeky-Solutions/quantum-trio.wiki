@@ -118,9 +118,12 @@ Generic reviews using Django's `GenericForeignKey`.
 
 ---
 
-## 📊 ER Diagram Suggestion
+## 📊 ER Diagram
 
-To visually represent this design, consider generating an ER diagram using tools like [dbdiagram.io](https://dbdiagram.io), [draw.io](https://draw.io), or [Django Graph Models](https://github.com/django-extensions/django-extensions).
+Here is the ER diagram representing the full database structure:
 
-```md
-![Database ER Diagram](https://github.com/your-repo/wiki-assets/er-diagram.png)
+![ER Diagram](https://github.com/Learnathon-By-Geeky-Solutions/quantum-trio/raw/main/CareHUB.drawio.png)
+
+---
+
+_Last Updated: April 2025_
