@@ -1,45 +1,83 @@
-
-# 💇‍♀️ CareHub - Beauty & Wellness Booking Platform
+# 💇‍♀️ CareHub – Beauty & Wellness Booking Platform
 
 **Welcome to the official wiki of CareHub – your all-in-one platform to streamline beauty and wellness services.**  
-This project was built as part of Learnathon 3.0 under the team **Quantum Trio**.
+Developed by **Team Quantum Trio** as part of **Learnathon 3.0**, CareHub modernizes salon and grooming experiences through smart booking, filtering, and management tools.
+
+---
 
 ## 🚀 Project Overview
-CareHub is designed to address the common pain points experienced by people in Bangladesh when accessing salon and wellness services. From long wait times to unreliable providers and lack of real-time availability, CareHub brings modern convenience to grooming with tech-driven solutions.
+
+CareHub aims to solve common challenges faced by customers in Bangladesh when booking beauty and wellness services:
+
+- ⏱️ Long wait times  
+- 📞 Inaccessible or unreliable providers  
+- 📅 No real-time availability  
+- 😓 Manual bookings and lack of digital interfaces
+
+With CareHub, everything from appointment booking to post-service feedback is managed efficiently through one unified platform.
+
+---
 
 ## 🎯 Key Features
+
 ✅ **User Authentication** – Separate login/signup for customers and shop owners  
-✅ **Customer Profile** – Manage personal details, preferences, and bookings  
-✅ **Shop Profile** – Maintain shop info, service offerings, and workers  
-✅ **Advanced Filtering** – Search salons based on services, ratings, reviews, and location  
-✅ **Ratings & Reviews** – Rate and discover services through feedback  
-✅ **Advanced Booking** – Schedule appointments with time/date slots  
-✅ **Service Provider Selection** – Choose your preferred stylist/expert  
-✅ **Payment Slip** – Auto-generate confirmation receipts  
-✅ **In-App Chat** – Chat with shop managers for clarity on services  
-✅ **Booking Reports** – Detailed insights for both customers and shop owners  
-✅ **Order Confirmation System** – Dual consent required to mark an order as complete  
-✅ **Post-Service Rating** – Only possible once service is completed  
-✅ **Shop Dashboard** – Manage services, bookings, and employees  
-✅ **Notifications** – Real-time booking alerts and reminders  
-✅ **Admin Management** – Powerful control panel for platform administrators  
+✅ **Customer Dashboard** – Manage bookings, preferences, and profile  
+✅ **Shop Profile** – Define services, pricing, location, and worker details  
+✅ **Filtering System** – Search by service, ratings, price, and location  
+✅ **Ratings & Reviews** – Transparent feedback system  
+✅ **Advanced Booking** – Book services with date/time slots  
+✅ **Expert Selection** – Choose your preferred stylist or wellness expert  
+✅ **Digital Payment Slip** – Auto-generated receipts after confirmation  
+✅ **In-App Chat** – Customers can chat directly with shop managers  
+✅ **Booking Reports** – Analytics and insights for both users and providers  
+✅ **Order Confirmation** – Dual approval system for booking finalization  
+✅ **Post-Service Feedback** – Rate services only after completion  
+✅ **Shop Dashboard** – Tools to manage bookings, services, and employees  
+✅ **Notifications** – Real-time alerts for upcoming bookings  
+✅ **Admin Panel** – Central control for managing users, shops, and reviews
+
+---
 
 ## 🏗️ Tech Stack
-- **Frontend:** HTML, Tailwind CSS, JavaScript  
-- **Backend:** Django Framework  
-- **Database:** PostgreSQL  
-- **Project Management:** Asana ([CareHub Board](https://app.asana.com/0/1209363821145650/1209363827689666))
+
+| Layer     | Technology           |
+|-----------|-----------------------|
+| Frontend  | HTML, Tailwind CSS, JavaScript |
+| Backend   | Django (Python)       |
+| Database  | PostgreSQL            |
+| Project Management | Asana [📋 CareHub Board](https://app.asana.com/0/1209363821145650/1209363827689666) |
+
+---
+
 
 ## 📁 Repository Structure
 ```
 quantum-trio/
 │
-├── carehub/                  # Django backend app
-├── templates/                # HTML templates
-├── static/                   # Static files (CSS, JS)
-├── media/                    # Uploaded images/media
-├── .env                      # Environment variables
-└── README.md                 # Project readme
+├── booking/              # Handles service booking logic
+├── carehub/              # Main Django project configuration
+├── my_app/               # General app logic (common/shared functionalities)
+├── registration/         # Manages user registration and login logic
+├── shop_profile/         # Shop dashboard, service management, and worker details
+├── user_profile/         # Customer profile, bookings, and preferences
+│
+├── static/               # Static files (CSS, JS, icons)
+├── templates/            # HTML templates for rendering views
+├── theme/                # Custom design/theme assets
+├── media/                # Uploaded images and media
+│
+├── venv/                 # Virtual environment directory (local Python environment)
+│
+├── .env                  # Environment variables (keep this private)
+├── .gitignore            # Git ignored files and folders
+├── .hintrc               # Linting configuration (HTMLHint or similar)
+├── CareHUB.drawio.png    # Project architecture or flow diagram
+├── LICENSE               # Open source license info
+├── manage.py             # Django project manager script
+├── Pipfile               # Pipenv dependency tracker
+├── README.md             # Project overview and instructions
+├── requirements.txt      # List of Python package dependencies
+
 ```
 
 ## 🧑‍🤝‍🧑 Team Members and Mentor
@@ -59,17 +97,10 @@ DJANGO_SECRET_KEY=<your-secret-key>
 DATABASE_PASSWORD=<your-db-password>
 ```
 
-## 🛠️ Development Guidelines
-- Create feature branches
-- Make small, focused commits
-- Use descriptive commit messages
-- Submit pull requests for code reviews
 
 ## 📚 Resources
-- 📖 [Project Documentation](#)
-- ⚙️ [Development Setup](#)
-- 🤝 [Contributing Guidelines](#)
+- 📖 [Installation Guide](https://github.com/Learnathon-By-Geeky-Solutions/quantum-trio/wiki/Installation-Guide) – Step-by-step setup for local development
+- ⚙️ [Development Setup](https://github.com/Learnathon-By-Geeky-Solutions/quantum-trio/wiki/Development-Setup) – Framework structure, environment, and tools overview
+- 🤝 [Contributing Guidelines](https://github.com/Learnathon-By-Geeky-Solutions/quantum-trio/wiki/Contributing) – Best practices for collaboration and pull requests
+- 🛡️ [License](https://github.com/Learnathon-By-Geeky-Solutions/quantum-trio/wiki/License) – Open-source licensing information
 
----
-
-> Built with ❤️ by Team Quantum Trio as part of Learnathon 3.0.
