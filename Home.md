@@ -4,6 +4,7 @@
 Developed by **Team Quantum Trio** as part of **Learnathon 3.0**, CareHub modernizes salon and grooming experiences through smart booking, filtering, and management tools.
 
 **What We Offer**
+
 Effortless Booking - Book your favorite services with real-time availability. Filter by location, price, or ratings, and choose your preferred stylist or expert.
 
 Seamless Communication - Connect with providers via in-app chat for quick queries, and stay updated with real-time booking notifications.
