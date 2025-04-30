@@ -36,8 +36,7 @@ With CareHub, everything from appointment booking to post-service feedback is ma
 ✅ **Ratings & Reviews** – Transparent feedback system  
 ✅ **Advanced Booking** – Book services with date/time slots  
 ✅ **Expert Selection** – Choose your preferred stylist or wellness expert  
-✅ **Digital Payment Slip** – Auto-generated receipts after confirmation  
-✅ **In-App Chat** – Customers can chat directly with shop managers  
+✅ **Digital Payment Slip** – Auto-generated receipts after confirmation    
 ✅ **Booking Reports** – Analytics and insights for both users and providers  
 ✅ **Order Confirmation** – Dual approval system for booking finalization  
 ✅ **Post-Service Feedback** – Rate services only after completion  
