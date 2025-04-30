@@ -86,6 +86,7 @@ The UI/UX design of CareHub is centered around simplicity, accessibility, and ea
 - Dark mode support
 - Real-time UI updates using AJAX or WebSockets
 - Improved accessibility (ARIA labels, screen reader compatibility)
+- Add payment system
 
 ---
 
